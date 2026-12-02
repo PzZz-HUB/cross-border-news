@@ -1,5 +1,478 @@
 [
   {
+    "date": "2026-12-02",
+    "news": {
+      "TikTok Shop Seller": [
+        {
+          "title": "U.S. businesses on TikTok Shop see 84% year-over-year sales growth during Black Friday and Cyber Monday event - Newsroom | TikTok",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZkpDU0tTMjBuRWZtY1EzU1V4akhyZV9Sd1U5UE5uQXJURDRIM1hFUWJEWEpYb0IxeXpJamZJaUp5WjJ4ZWNGVkZ0SnJldmZnaUxDTGdPa0k1NFQ0dHJVOU9PSVBXcGhwVVFSN19EclJudWdHb0Z1R3VhVGlVSmdtNlZxWDJMOVZkR00waFlVdjVreHdyc3hn?oc=5",
+          "summary": "TikTok 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "TikTok Shop Seller",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ],
+      "Alibaba.com": [
+        {
+          "title": "- Alibaba.com",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LZE93VkZYbEU3WjY4ZHRjaUFnc2pxX2h2aExxR1paSC1OeU01S19Qc0N2bXc1cVBacURVT1JIUUdyY1k1aUxXc3F0VF9uUkRreDZlclBISzl3cGlhZ1E?oc=5",
+          "summary": "Alibaba.com 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "Alibaba.com",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ],
+      "GOV.UK": [
+        {
+          "title": "Update on customer requests to remove information",
+          "link": "https://www.gov.uk/government/news/update-on-customer-requests-to-remove-information",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "命中业务关键词: custom",
+          "rule_triggered": "weak_match",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ],
+      "CBP": [
+        {
+          "title": "CBP announces Verify My Exit capability within CBP Link - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDU2Ymwwbmh1ZlN3cG1ybnVuSlgwTXBqU3k3aUgzWklNQ2NlMUxUaGNyS1Q5RE1BNTNfVjlmeVdPN21UTTczX3o2X3BzOWUwQUZmSXFuZDdJY3plM1pJMDNZakJ3bmN4VnEyTGcxZW11dDdBbHRIbWFFQjd0ZURUZlVJUmhLVVlsOXRsbE1XNjlMWE5ycTFuSXVFMTdzc2dYbDNaYVRyREdya1U?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-02 19:22:24"
+        },
+        {
+          "title": "CBP nabs over $2M in marijuana within UK bound air cargo in Atlanta airport - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenpITGZ1anNaVjlFcF90Z0J5VmRaYnJzLURKYnNubHZsWmdwaHdBZlpGdHE5UjltbXo4bW40LVZET0QzWThfSEZBb0pRZElVTzNxR1g4aWdma3c4bktxNFBPVEJ0OHVDNXhreURLRGJIeTRQUklvV0lwU3JDRDF2enRvQTlXbXhQem9WQy02Y2VEbmUtLWJ3aHFjdzNDYUk4VzY4VnZlTjdOUnBkdVdzNHd3?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-02 19:22:24"
+        },
+        {
+          "title": "U.S. Border Patrol highlights third-country removal consequences for dangerous maritime entries - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREJlQVRDZWNjRmJmcUpiRVpLdFg3cVlkUW1Da2UwQzRmXzlrbkpBbE9JS3pTNllJWHhlVXRGZy0xT0pRRUQxb2lzeUc0NEs2bEVRUWNZalJmWldmVnBXbDEwYzVVbnlJaFRUWnJEdlVZY1VsclVlLThYZV90RTlyWUdfdGRFd1FodlY4S1VWekt3R1RSR1hMdmNfeC1GUXpsUTJsa0hpY3VCQnJNMVJobg?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ],
+      "USTR": [
+        {
+          "title": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices - United States Trade Representative (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPR2tscDhxUWEzUzlzNndaS2RXLVkxOHN1N1VXSHVFX2pGVUQ4OURhWUFMU29MMDFJMzZDckdMRVpJV2ZOQmZ2c2pHaGdIS05XN2laUktsNERaMG94WU5TNmZGaE40ZlhrVlBCLUZ4UVJ4cFNOOS00cGtCejhWRWpVcW5oWXA5QXVWaFQ2dC14X0NFYzV6OFQ5aHpxd3JxWGFjdXd6NnhmcXJXY19td0V5UkU5VnlXaUpXWHBhS2JFZVY2Zjhld3gtaFlQQjdlc2o5OG8wQzBMZzZhTHJHQ2R2QWFJY2J6MnpBZmpLQUlTdDM0VldicTQ2Q0R4clV6dk5oQ3RpTDZmZkF3UQ?oc=5",
+          "summary": "USTR 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "USTR",
+          "pub_time": "2026-12-02 19:22:24"
+        },
+        {
+          "title": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy - United States Trade Representative (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWUQtWmV3MkxsVzMzODdITDhpT0NDenBudzhoNFFTQUE0c0pLTEVJc2J5Z2VUZXExRHdKSlJTa1NGblhLQ3lFWXgzaGFpN0ZCc0dNeG9GWDJyWmpnb2RxOHprOE9fT0cxMHZPUFlkZE1keWpTNldhY0U1cnNLckJEN0tIYVBDRi1YT0VkTkZGb2xUeEREY1U4Yi1uV2hqR0VZMThqLUx0Q1RESDBwSUIwMVlsTTZrSEVQZFFObk1Gc1V1MzY5X0pCei0xcWdyVlkxaGEyZ2ZYQy1VUVROd0RZcEJ4RzNHaGNfN1dKVHhsbG02U0JoMFlQRi02TXFlWHI5TUpzR0VsSQ?oc=5",
+          "summary": "USTR 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "USTR",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ],
+      "商务部": [
+        {
+          "title": "中国出口管制信息网 - 中国出口管制信息网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiZ3RxeEdzTzZlbmR0UXpDUWp2SmZqLUR5NnZBM1RubjlkLVh6VVN5MnRhNmFuSXRLR3B5aHhqV19zNUpGRHRrbmhxWFpLUmRNTmN1eTFienQ4eFc1QU0yQlVyYUR4MXNQUTN2OWFuQURIS0E?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ],
+      "税务总局": [
+        {
+          "title": "- 国税总局",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1icktwYl84ZXF3Zzk4cU41N1ktTEZQcEs2WEoyT18wTGFpMS1MTGNRaDd0VVRGV0wyWWZxR3RZRkZEaEh1UnF3SDJFRkpvOWl1NWZV?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-02 19:22:25"
+        },
+        {
+          "title": "国家税务总局呼和浩特市税务局第二税务分局2026年11月非正常户公告 - 内蒙古税务局",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3pKU0hzbWMyUGk2YXNnUnloYnBOUS1HVzJIWEQtbG1RNmlLUnZQUUl5Wlh2WTFfMGpkUzRseUpsc3R6Q2hsSGZ5dGktN2RRdGJqdkpNVW40RTVTcXJfdVhVc2JjRzVGaHRhdFdvN2Jza1IzcThYVF8yaGJIYzZUTUthQWQ2bzdE?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-02 19:22:25"
+        }
+      ],
+      "DHL": [
+        {
+          "title": "DHL PartnerLite",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXQ1g3U2l3ZVdMWG1kZFZGVWxRSUduT2FuRF9WQVpxSE5MMVBOSWwzWEk1UVFnV2MzWHV3VUU0M1pSTTNMWGlHY1U5bC0zTlFPQkpR?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://ai.google.dev/gemini-api/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-02 19:22:25"
+        }
+      ]
+    },
+    "quarantined": {
+      "GOV.UK": [
+        {
+          "title": "Crackdown on ‘honour’-based abuse accelerated",
+          "link": "https://www.gov.uk/government/news/crackdown-on-honour-based-abuse-accelerated",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-02 19:22:24"
+        },
+        {
+          "title": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+          "link": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-02 19:22:24"
+        },
+        {
+          "title": "UK Statement at the Twenty-fifth Session of the Assembly of States Parties to the Rome Statute of the International Criminal Court",
+          "link": "https://www.gov.uk/government/speeches/uk-statement-at-the-twenty-fifth-session-of-the-assembly-of-states-parties-to-the-rome-statute-of-the-international-criminal-court",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-02 19:22:24"
+        }
+      ]
+    },
+    "statuses": {
+      "Amazon Seller News": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "TikTok Shop Seller": {
+        "candidates_found": 1,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "Shopify Changelog": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "eBay Seller Updates": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Walmart Release Notes": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Shopee": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Lazada": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "AliExpress": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Temu": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "SHEIN": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Mercado Libre": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Coupang": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Rakuten": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Qoo10": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Allegro": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Kaufland Global": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Alibaba.com": {
+        "candidates_found": 1,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "Global Sources": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Made-in-China": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "BigCommerce": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "WooCommerce": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "SHOPLINE": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "Federal Register": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "GOV.UK": {
+        "candidates_found": 4,
+        "confirmed_count": 1,
+        "quarantined_count": 3,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "CBP": {
+        "candidates_found": 3,
+        "confirmed_count": 3,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "USTR": {
+        "candidates_found": 2,
+        "confirmed_count": 2,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "EU Taxation": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "海关总署": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "商务部": {
+        "candidates_found": 2,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 1,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "税务总局": {
+        "candidates_found": 2,
+        "confirmed_count": 2,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "USPS Service Alerts": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "DHL": {
+        "candidates_found": 1,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_with_confirmed"
+      },
+      "FedEx": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      },
+      "UPS": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-02T19:22:24.846215",
+        "status": "ok_no_candidates"
+      }
+    },
+    "summary": {
+      "total_confirmed": 12,
+      "total_quarantined": 3,
+      "total_dropped": 1
+    }
+  },
+  {
     "date": "2026-12-01",
     "news": {
       "Amazon Seller News": [
