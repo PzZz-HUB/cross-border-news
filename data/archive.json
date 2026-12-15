@@ -1,5 +1,486 @@
 [
   {
+    "date": "2026-12-15",
+    "news": {
+      "Walmart Release Notes": [
+        {
+          "title": "Rethink the Remodel",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydEMwOFBSQnRmckVEeFVwVXlRb0thOEJGY1l0djJwNzJkNjh1eHlXSDJtd1Y0dGlBX2J0YnVuM2xiT05nQ2laWHplcW1oLU5sdFVkenFXYV9Ebk5zRnJvNVI2eWFXUUU?oc=5",
+          "summary": "Walmart 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "Walmart Release Notes",
+          "pub_time": "2026-12-15 17:45:46"
+        }
+      ],
+      "GOV.UK": [
+        {
+          "title": "UK statements at the December 2026 World Trade Organization General Council",
+          "link": "https://www.gov.uk/government/speeches/uk-statements-at-the-december-2026-world-trade-organization-general-council",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "命中业务关键词: trade",
+          "rule_triggered": "weak_match",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        }
+      ],
+      "DHL": [
+        {
+          "title": "Data Center Logistics Specialist I job | Operações jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUtsN2g3bTlqSFV4aDZONEY3cjRBbjFycVhjS0Z6azR1bUtMcWI0OEY2YWNuX1pKZWhmQmlGRVhaQ05QZFk5VktGZENZRkxwRW5jeU1CYVFOaEs3WFVzTnIxQ2huMjd1eXFlT3ptX213cDlBZVJUVV81UXB3cFpJU2lKeldHV2xJMFc5cHo0M09qTGlwOHpybmRGc0NfaXY1R0lwRWU3dkRjcVJQeWd5ZUREVQ?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "IT Manager- Makkro Fresh Samutsakorn job | Not Specified jobs at DHL",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZk9CbnVzOUxDVUFsZzVodVVsTi1mMUI4MmdHdk5fS19ONjhuckd1QmZRbmpXbHhNekRMVnVMZkd5U3N6aGxxcFdJSHNtdWgzUm9vZ1c1cDRmUGRpTWlGeW95ODFMYUMxMGluOTRxVW1PS3MyMnZTYzRibk90b0JRMXQyVXhsLXlEUDVpN1hSMXl5czRTbUwtc29ZWWFBM2t2WXhlQUJPVTdFcVg4dXVUMHhpVzM?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Forklift Operator job | Operaciones jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODFVMkl3bXRoWkNhUUNYVThIbWd2VmdXZ080eWJLR3U3M3ZJWk1famZnMVNXeTNBT3hvT1NsVnZxQmxLXy1lMFBpaDlFV0VoVHpCeS1hVkQxVFY0RFVBcnk3RFpMNTM1VjZVY281TW0zVEVZOE04bEZiOU45LTdZTlNWbUxhOXNDdkIzUkU5LUFqNjRwZVN3ZThjRTI?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Group Coordinator Lead job | Operações jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWhzRk92TTNONGxBazhveENwUmlfekY4N0Vod2N1dnRWd0hObGZ2UEdSZGo0aTlpQlh3MU5xbkF3Vi11UzZGM0VHQkpkVTJOV2RGeWFMRHpZNXJQNm80MGxKeGlRelp1RkdwX3JING5FMG9md3hCaWxKUUNLZXB6clZZYVlXeUlub21VQkprai04b0JMNklHLWFZQVE3V3NpTGg4?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Forklift Operator job | Operations jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkVlQWxUZEZMUHJIRHRjZ3VwSm9rVkdoVlFXU1pHVWZRb3M5NmxKWTNHSXhhMkRWdTJoSVZxdk9RQ0N3UTd5eW9xejRPTEcxMzVuT0I3WGtlQ082SFNfTmNpNFhScU9hcVlmcFZZVVBrc2RXOEZkT0VpRFBqT19fYlJyZmpkcHJPdm5JTERTdlYxZlFXVTZj?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:47"
+        },
+        {
+          "title": "Team Leader - Finance Controlling job | jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWNCV3QxZERzb1huaTZpWHJDdnQ4aV9fNEY4bi0zMnIxNFlESS1VSUE1VHFKZTA5OEZpWjl4c2RwTGhUVzJWYXVtNHkyMzlkWldoMTBrUHE1YWtoUzhzTmZ6ck9SV1NsQWxVSDRvZ0lKN3F1ZWZvRWstTVQ4UWZ4NWVZQ3EtRi1vdmdtMDFZTHA3amdlRlFZLUNsaFM?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:47"
+        },
+        {
+          "title": "Implementation Design Lead I in Westerville, Ohio, 43082 | IT at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajFvcVZTSnYyMkIyTXhQSDlNNm5HNDNMMDdIV1VkNzVTcFpmVHBhWDJRWjhfN29XX05hbEVVdFlfU19sck9mLTZMWHpHOWJVaWxGa1d1Ym5rOGNBMmZ2ZmtkdFltM0FpQVpPX05wSVZVWkV6c29IbDRodHpOcHBXYWczNGZCSmFDRzJKazNRNF9taVRieUlRbkdaX09xQmJKdUpmN3pB?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:47"
+        },
+        {
+          "title": "BUIT Project Leader II in Westerville, Ohio, 43082 | IT at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHI5MGVMWXFLbU9yanJvVXhRYjdNQzJ2X1VKREJ5T3VzcjlRTEZ6OWZ1WGI5eXFKU3ZSaE80VXdId0p3bTFzREpwNUs4eWFDZWF6Z0pEX2tSdmRvaTdWSU82ZFRTbGVkQ1AtMDZMYWxFSlNTWi1leTNfWTFnUU8yVlBaMGs3LVg1d3Nuam9QUnNITHNJMVJvazV4MWw2dw?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-15 17:45:47"
+        }
+      ]
+    },
+    "quarantined": {
+      "GOV.UK": [
+        {
+          "title": "As AI systems become more capable and more autonomous, governments have a responsibility to ensure that the risks are managed and understood: UK Statement at the UN General Assembly",
+          "link": "https://www.gov.uk/government/speeches/as-ai-systems-become-more-capable-and-more-autonomous-governments-have-a-responsibility-to-ensure-that-the-risks-are-managed-and-understood-uk-stateme",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "New Chair appointed to the Royal Mint Advisory Committee",
+          "link": "https://www.gov.uk/government/news/new-chair-appointed-to-the-royal-mint-advisory-committee",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Member appointed to the Independent Advisory Panel on Deaths in Detention",
+          "link": "https://www.gov.uk/government/news/member-appointed-to-the-independent-advisory-panel-on-deaths-in-detention",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Tees Valley Combined Authority: Best Value Inspector appointment letters",
+          "link": "https://www.gov.uk/government/publications/tees-valley-combined-authority-best-value-inspector-appointment-letter",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council",
+          "link": "https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Russian shadow fleet vessel SMYRTOS",
+          "link": "https://www.gov.uk/government/speeches/russian-shadow-fleet-vessel-smyrtos",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        },
+        {
+          "title": "Response fulfilling commitment to bring together the available evidence on work coach and third-party employment support",
+          "link": "https://www.gov.uk/government/publications/response-fulfilling-commitment-to-bring-together-the-available-evidence-on-work-coach-and-third-party-employment-support",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-15 17:45:46"
+        }
+      ]
+    },
+    "statuses": {
+      "Amazon Seller News": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "TikTok Shop Seller": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Shopify Changelog": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "eBay Seller Updates": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Walmart Release Notes": {
+        "candidates_found": 1,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_with_confirmed"
+      },
+      "Shopee": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Lazada": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "AliExpress": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Temu": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "SHEIN": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Mercado Libre": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Coupang": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Rakuten": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Qoo10": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Allegro": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Kaufland Global": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Alibaba.com": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Global Sources": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Made-in-China": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "BigCommerce": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "WooCommerce": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "SHOPLINE": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "Federal Register": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "GOV.UK": {
+        "candidates_found": 8,
+        "confirmed_count": 1,
+        "quarantined_count": 7,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_with_confirmed"
+      },
+      "CBP": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "USTR": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "EU Taxation": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "海关总署": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "商务部": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "税务总局": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "USPS Service Alerts": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "DHL": {
+        "candidates_found": 8,
+        "confirmed_count": 8,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_with_confirmed"
+      },
+      "FedEx": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      },
+      "UPS": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-15T17:45:46.610275",
+        "status": "ok_no_candidates"
+      }
+    },
+    "summary": {
+      "total_confirmed": 10,
+      "total_quarantined": 7,
+      "total_dropped": 0
+    }
+  },
+  {
     "date": "2026-12-14",
     "news": {
       "TikTok Shop Seller": [
