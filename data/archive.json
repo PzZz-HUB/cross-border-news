@@ -1,5 +1,728 @@
 [
   {
+    "date": "2026-12-23",
+    "news": {
+      "Shopify Changelog": [
+        {
+          "title": "Chargeback reports now use the unified Disputes dataset",
+          "link": "https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset",
+          "summary": "Shopify 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "Shopify Changelog",
+          "pub_time": "2026-12-23 04:10:28"
+        }
+      ],
+      "Rakuten": [
+        {
+          "title": "How to Obtain an Authorization Number (Provider Change / Service Transfer) - 楽天モバイル",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqd0VBZUpDOE1RaDdRZEVoWHI4YkJxckZmLWJUV2h0N0ZyLVhBblI3cHRaYVd0VDlacFFtczUxY01MLTJlSzNUZE1OOHljNVA0RFEycVIybnB5eUltV2ZDUGdGUk1pTlNqTTYycEFKM1llTkctaWZNOGVxTHJmQQ?oc=5",
+          "summary": "Rakuten 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "Rakuten",
+          "pub_time": "2026-12-23 04:10:28"
+        }
+      ],
+      "CBP": [
+        {
+          "title": "Trade Information Notice: Additional Requirements for Foreign IORs - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmxFWmJlemFwM0xqSE1vYkNLUHRpdURCQWpDeFA5a1ZuaWdDcFNidDBDcGpRNkZ5ZGhsWkxkbmxGMmROVDFTTVREaVpjc3hXS2J3X3JGZEpPS2QyNkhlZEVjaV9lS0dpNTdaZ0xzbmVyV1dJSTdCS1NrZVpqbGg5VHE2VzNOWVBZUDRCV3RJUUw5VndLSzd3WEI0VTJNQXdC?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "CBP, federal partners intercept boat off Southern California coast, apprehend 31 - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWJFQWJ5QlJjazZDOHZHSmtxSm9Gb3Zkb0VFdUxpUGs0bmxzZ09SOHppLWVDb3dfMGtJM09haGcxMTFkUFZVSG5ZaWxnaE0tbDd6cnQ2QkJ1VzB1MTRJOWl5NmpoMkNUbmxtVlB1eGdTa2NaVEo1RXBLcmltbzhybUZWY0FJSTlXcXF3RFRua2VlYzIzVXEyblVOOU1jeU51ak9JUXpMdXJIWmZnWm1BY0Vlaw?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Draft Environmental Assessment: Carrizo Springs Border Patrol Checkpoint, Texas - December 2026 - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkFpQkYwTVZhdjNNNlhCbGN0Zk5wSFJGMGNGVnNLTVdjMnVXMlhqUERXbk1wdmx1YkZxWHhfb3V4V3Vpdjl3enl1dkQ4WnNiNXdzYU5ST0VPTE5vQ2Z6Tk5HTVNFNWpRS3prUVhVX2VLTWtLa3VqVkQxeWtXYWt0VmFRQTJvLWpWUWRDQktxampoTXRoeXlyQjFDX2ItaWx5ZUc4cU5VQUVLblZlREVMRzRHMUF3QQ?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "San Diego Sector Border Patrol agents seize over 23 pounds of heroin strapped to driver - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2MxUjJSR2psa29WbzRaMVlkWVFLdnNqa2RQWGxMWWs0OEdsMTNFSjFab0FiRnpINUJWTHdXM1g0Y2RBblRldC1kOWpLNkNGTTVMZjIyNEJGS1JyLS1HaXJPc0FfWkRXd3Jjd2dfcW5hZ2RjRzVQSFdYcDZTWHY1cV9teEE0X04zd1lIbUhvRkxyVE9aUkc4UGNRNnZNV1Y0aVhZQVMyUmpHWXEzTUktQTRjWjE?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Customs and Border Protection officers seize nearly 37 pounds of methamphetamine at San Luis Port of Entry - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGk3QWpVTFQzV0k2ODh0Q3lqeExfSWR6WmhYVWdscW9fQnZaYnR1RVRBMmNTRE93dFY2UWotc3h2YXJWX2FBd3g0SnFRU0NBUlhEMlc5bkM5YnpwRmljeW45YUhXQVJyM2ZWenpsckRNRjItQVRIbEVFVTMzMFZTb3AyOGQtTExoaTJjMS1kb3VGQkcyNUJYMVdHUnlZOWU3UU52WVk4ak5OamRtVnY4?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Vanceboro Seaplane Base (KME8) Fact Sheet Details - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDZwWGZiXzBiOUMya05PbmhXdVZMbHNQX3B5a3BjbTM0bkY3Z0x6SEYza1o4ZGlURXp0YUhyT3RGb2JRckJYZVNGQkphWmtFT0RsdnU3cjl3bDZMMFVCYktOcW5DSTZkVVBTMmNGSGpxazg1WVNjMTdSYy1ULUlkbU4zM1RyT1R5WW1zZzczMFVlNFFybVVreQ?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "How to Set Up and Manage an ACE Portal Account - U.S. Customs and Border Protection (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lTTRfUUdmU2JCR1ZjWUxsOXBFc0dXYU9uTW1DMDVtNzJwdl9ZdjZRQzh6WVpIcVBmdTZHaW4tOEI5Rm9KbTdPcmxZR3Q2UWRUSHI2MFM1YTJMRzl4WEFnYw?oc=5",
+          "summary": "CBP 官方发布",
+          "reject_reason": "源端白名单直通",
+          "rule_triggered": "auto_keep",
+          "source": "CBP",
+          "pub_time": "2026-12-23 04:10:28"
+        }
+      ],
+      "海关总署": [
+        {
+          "title": "金陵海关2027年1月份“关长接待日” 工作安排 - 南京海关",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWTFtTkpBYWd2Tl9GMFgyaVlvQUI0dGJFWThNcDh5VDNwTVdjNW9oVXRhRGdiblkwX29uV0wzMHBDZ0paUHNyRW5GdzNaQzN1cGt0OXhQQzVlaGxrWlhaMXQ1Q1RBYkp1YzlxU1Vvd0ZfOEpQNWtLV3dlX0tEMmVpN1U4Yi10NE96Z1NmZ3JkQTFkY1U?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "峒中海关2027年度食堂食材配送服务采购项目（项目编号：YZLNN2026-C3-764-ZYQT）成交结果公告 - 南宁海关",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORk9rVGRuYy1NUGdVV1BrZ2JsLWRsbzZfUHRmTXlpUkR5R3hPOVVLaEJ2OUswUFRhblN4bzI3TTZCcUpiM2RNMHk5OHU0TVlxY0tIRFFhdXBNcXROR2JjRzcxS1BfWUFBekIzb1BqUnhUUUFTbWFndTNsVGVoTDFCSGtQcmI5blJPTmVkU1hzSzFkb2c?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "重庆海关拍卖公告（2026年第六期） - 重庆海关",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelQ4d3Y5cWt5ZWIxMjRYejRQVzV6QjRWQm9OS3dIOHBqYTByNHZackt3UDVoblRwa0JZdXhySmh4UzlRSWI4d3RIMC1aWTFaaXhwNmctWTNYQTNsNXhBd2k1YmUxM1hWZVQyUWpuS3pJMmZ2dWxCVEZJTXJNVnBHM2NkWFN2bkNfekU2cWRYOWpFb3NLSk9iZw?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "- 重庆海关",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVBvelJGTWVYSnVnd2FmM01FMnJBZmRxYXhrdzRVNVNmVDh3bXlBNk80bkthTURCMjhlQWprSHZsZFBqRmNIMU9YZlRMYlBTalBqdXRvT196V0xqd1lQaXV1N1NEU0VHRGZSUEhFb0Z6c0IzWmxnMG9GU1hJVTAtdVhiTUFjdEtoTng5VUl4NDFweWswUEhPcWtKYWY1NEFf?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "- 南宁海关",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEZiWEZaaG9rc1FwbUlsS04tSWFudjVYZWNWWlMwR0J0eTVvenN5RFNMbFRwTmtpRWZRVjV1bmE4ek8xai1YVWhFRVdCSFlibmdRanZ6elB3YjkyNTh6aWNtV28xZG10UkE1LXZiRDBNYmlnbTdyZkJVOFVjMTNZM3I5dmEtSlJ4elBZYnVwR3Ewci01XzRnZVAtZTJ5UQ?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "海关总署公告2026年第178号（关于中国和塔吉克斯坦进出口禽肉检验检疫要求的公告） - 满洲里海关",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUI2QW0wWHpteFIycy1zTzJPMGZfeDZxUm90bmM0Z3lrNm9UZ2lTdllxdG15OHN3VmQ5Yldranp5WlAxYjQ3c1Bkemc5RXRjVy1PVV9TSEpXa1ZoQXFmZVVhZVFLWWZiV2xZQVYzZnFuVjVNekYwZk9nYXZlM19heVZVam9mYWppbG9odGFHTVZtR0lNNXBRTw?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "宿州海关对出口危包使用情况开展现场监管 - 合肥海关",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlRlbU9sS0IwcG1ZdGc4ejVhN1VxUDBVbG4zMHVKTTh0TEFDSGJjUE8wWGxKYzFvWkVfTVI5MDRxRHRZa1JwVHU0dWp6dGQ2M2xVYklpV3RSZGNMLW5sN0M5cDZYb2tSX08wRzhESDBYMHBSVTdHUUhqMmRaUDdGdGlnMXlFQWtmN2h5cklR?oc=5",
+          "summary": "中国海关总署 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "海关总署",
+          "pub_time": "2026-12-23 04:10:29"
+        }
+      ],
+      "商务部": [
+        {
+          "title": "- 商务部",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IaFQwYnJDSzk5V1l3V245R1ZuZnY1X2ItR3UwZWZuV3h4YnkwZ1AxdUtjS3E3dXVSWHJmaVNodEUtSzduVmZEdENR?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-23 04:10:29"
+        },
+        {
+          "title": "企业名称: 所属地区: 备案状态 - 商务部 - 中华人民共和国商务部",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa21vWWZJTllYQXdNTG5hTC03YUtoTmx4MVVLQnozMVZTbFpUb3NyVHJvMDVrS2ZzOUtPOWNfMjhubHIwRlAzRm5oc19BaUhhWU9oMXVyY1lnaXU4dmdfMlRIckNXSTZWXy1FQ1JZSVMyYTZEc0RzRmJReHh5VWNtZzhiV0dkTUpvaGF1MDU0Yi0tektPaUJMT3oxUQ?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "法国企业拟利用机器人在太空组装数据中心 - 商务部",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sNWhFaEpmOFBxM3Y2T3dnTVliS1BXdThhR3hRWS1pUTVFUXlLN1pFaDdWTUlxZnAzd2ZMUjhucTdkUzFveXRWRnhpZDQ4UDY5MXU4TnFkVWwxRlNaU0Z4bFJUNXZsMjhmQThETzNUT3hVdkRQSkJJWjE2X3ZpZXM?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "- 中国贸易救济信息网",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaE9FT1MzNU9nYnlMd01NQzRDc0ZiU0VZN0pvZE1iV0dkZEtDaFNNRE5aUl82QmRHbmVfaWZzMml4YXdVQW5qcXhtTFM0OHAxbllPQ1dYMG9PUWt3X0tzZ1pOd3pHQWcxNUUxR2NUaE5SbXpNRmpVU2RwY1FYZ1plVVdB?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "商务部电子商务司负责人介绍2026年1-11月我国电子商务发展情况 - 商务部",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzZLWk5Rb1lGVWRvWEYwZkFrN3M1MF9TQlFVUW1XUUpEbVUwa3RBa2lIOHgxVDBJTW9vZGhuQ1lNc1RUQVJ3QllWZURaUi1RTUUxb2RweVk0cVNoVkJEajRFLWhrMk1WZ0JvMUlsRDczbldtWThlMXk3LTZaVFR3VVZLVWdnTXhfOU1Z?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "商务部消费促进司负责人谈2026年1-11月我国消费市场情况 - 商务部",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXA3RVlhWW5DUXVuWU9ZYXRnRVhvZ0lRaE9CVFBzTS11R0c3eU5qZ2xSc2FqZzFpa2FDNzNweU9OYzJwTEFHanhFenlORmVPQlVCbnhyWUpmT0JyQmZMamdaTWpxejQ1Q3FYSXZuVXVTbllYYzItYzY3OVZTZ3hxUEt4cE9TWmVPV3c?oc=5",
+          "summary": "中国商务部 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "商务部",
+          "pub_time": "2026-12-23 04:10:30"
+        }
+      ],
+      "税务总局": [
+        {
+          "title": "海南 - 国税总局",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lVWZXOFBSSW84VXlLSnVja2FvNjhKUXFyR29oYTNscHhITzdkR1FYaXNjbGNkalA4V0tzYnhEYWNldnBPZzVEZF9jNXB3b3VKMTNN?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "- 国税总局",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUzloTTYxczJoZWE5bnhQelpuWlVKSGFFRTU3MDBiYmJRSFlHbkRGU3hBYnZRVjdxNzJlUmFoU0x2dTVDdHlEMm9lYTR5U3F0aVNVQWdWR21QUkk?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "政策法规 - 国家税务总局政策法规库",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWWNZN3I0YWN6OE5uaC1hNWxPc3lhd1pyV05NakEzUXBzUjJSLTlnbHFGcl8tMTBvWnp6LTVRMnVOTUxFQmJNaVkzcWdFaFhpVHMwYXJrY1FYdkQ2RVA3Z2pmU2U3WE1mdGhSRzRlaFI?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:30"
+        },
+        {
+          "title": "揭阳：揭阳市税务局积极参与“谁执法谁普法”履职成果展示活动 - 国家税务总局广东省税务局",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX0prY3h4OUdEUTNKcUhMRnItZTFTSTJSSThfM25wRGdsSTJ2QmE0UDVZN3RTNTI5TXJiUGJIUmtvekt1SUpQQlpiSWd1aVFrRTc0V25ERUw4RE85SE53b2gzREdNd3lydFdJeHB1cDdMT3VwMjdrYWlaUXVHalY3amRDRU5XTnRXU2cwVnpzR3BZeFVWdEU1MDZVakNjck5HaklN?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "国家税务总局关于发布《增值税及附加税费申报表》及有关征管事项的公告 - 国税总局",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQWFMLWp5U3EzYkYyN2VFM05UcUNKLXFRcFk4N0lZMmFFSFpZZkJIUFdGeVdDSlJJN0hTTktyaE1PaWdBN291U1VtblRBeG9pNENlbHFqWVN2YTluQU9jNmhrczdOcFNkbVNaQmt1MXJlVFhZMExDeGR4NFpIV3ZBbEVIRklJbFAzRFFrNm9aeWpfTTJuMllR?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "守好合规“压舱石” 激活发展新动能 - 山东省税务局",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JTnpZbV9BbHZ5elpTak9DN0pYM25NOWFfd2oyMTZwNV9zWVRWTFdTdkI2ZVQ3SEZ1dkFMclczbnhuRmdpWjQ1cG1Nc0FKWnNueGZyN25Ic2J4SGJiOTUycm5jVzNOYnMxZ2pURmJneXdJRzY3X1Q4?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "正确认识税收的现代治理价值 - 广西壮族自治区税务局",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13aV81aHNfTnZOcDVGU1BXaVJSd19YV2RGcVdncDh2dEhCUWxTajZ4dGxic2J6QVlnMkNXdWRBYmJZb0VJV2RyaU53a1g3LUJaUXIzbW5oOURyRm9pb3BSLURBLV9EU3ljUTQtc0lqRXd4YS1SRmtPQXBB?oc=5",
+          "summary": "中国税务总局 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "税务总局",
+          "pub_time": "2026-12-23 04:10:31"
+        }
+      ],
+      "DHL": [
+        {
+          "title": "- DHL",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZTjFKV0d6MFVaV1pnLVlxYkdvMUhEVjExMXFYYnZMUlp1U2NNcWx3V0tpWUxIbWlnckVGdXVBanBuN21LVk1lSg?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "Station Services Manager (L3) - Birmingham, AL job | jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWkd4VFBRYjlQMER6MWNhcFkycnpKdGplRUtWSXB4UHZIOWE3bmg3ZGNfd1g4bGhDeFFUMDQwT01zZlhoaEdpQXcxNXBBNjNTemd6R2hUZWxFN0RJTlh6RWI1MVpWdl9pYm9jZ0dVVHVtaV9FQjlYNE1UYU9mRTRzeWRjaXBmZ1JVSXk5dkV2VlNZZ1Nxc2NRNGVlcFl1WDdhdGRDRFFlUUNVWHBNSnNyRjhPOEo?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "Retail Outlet Officer (Jabodetabek) job | jobs at DHL",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWDg1MWJrWHpXMWRET1dIc2xpQ1hHN3FLeEc2ZkVnSXE3RXptcE9xN2s2bGc2eVI0M1gwZ01PYUtXMll6bGpkQ0Jhay1LZC1oTV9lRjFsQzlhRnlXQTJnNXJIeWhRdXZfSnFCVW1Uc1lYUmFBMXAwSzc3Ym9iakc1WFlsVWlOenVCdEV5a1NTTnQ3M2dzMnVpTk9Za1hRcjg0UDg3eg?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "Forklift Operator job | Operations jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1dTR3QwS3I5ZkxfV2Y2SExfeGZndTZJLTRiSUJSTXZNQWxycnNPcWROSTl0VDVaS2sxNGdSdy1QekxacTlvWHVQYkRSYVpfQ05MSk10bW5zSW4wZ3UxRHJheV9ZNFNCek16eGdmdXo3ZXVZNGtZYnd0NkQyNzFWY21Sb3ZIR2UzeVQ0VjJMdTJQaUxzU0hlYThzNmxZTGlqRVE?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-23 04:10:31"
+        },
+        {
+          "title": "LSHC Warehouse Supervisor job | jobs at DHL Group",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOckQwVGNkdmtiaGc5bzRPb3pnclUtSVlYV1haTU52QjZxcDVfX0VxMGFuQ3RhVjN6aDZHSFV4WnFYQnhVOGR5UG9zOGIyeFFPbTRmaS1DcUthOUx3ZW15bDZfN0hEMk1SNWdfcXVfTmJuVlBDc1oxenktQWtxVGxUWndUQWtLVl9GYkc0dnpHN3hDQ1dnUllycG9Sb1o4RFE?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-23 04:10:32"
+        },
+        {
+          "title": "Area Sales Manager (L4) - Detroit, MI job | jobs at DHL",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX3N3VlFlTm0xRzhDdUg5LU5sUThSdzhIV3g4OTNKQm1HMlBTMFhqX3ZMT0xjRkNjWEVVbXVWbktNdGpKOWlfWEQ5Ui15Tm5rY0ZHb2Q5cW5IRjRHd0V4M0R5TFhCR09WSFVGTGVDV19kNmVidGZwYVA4X3MzaFpWNThpalc5OW1EYWlzeUdNQ0VqR0FXakdXVE9GSFJXMnF0UHh3?oc=5",
+          "summary": "DHL 官方发布",
+          "reject_reason": "AI Error: 403 The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/docs/troubleshooting#project-unavailable.",
+          "rule_triggered": "ai_error",
+          "source": "DHL",
+          "pub_time": "2026-12-23 04:10:32"
+        }
+      ]
+    },
+    "quarantined": {
+      "GOV.UK": [
+        {
+          "title": "Scourge of boarded-up shops to be tackled under £125 million fund",
+          "link": "https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "ENVIRONMENT SECRETARY SAVES CHRISTMAS: big progress on new bird flu vaccine to protect turkeys",
+          "link": "https://www.gov.uk/government/news/environment-secretary-saves-christmas-big-progress-on-new-bird-flu-vaccine-to-protect-turkeys",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "UK recycles nuclear submarine for first time",
+          "link": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Secretary of State welcomes decision by Executive Parties to accept £1.5 billion budget offer",
+          "link": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Certification Officer: Announcements",
+          "link": "https://www.gov.uk/government/news/certification-officer-announcements--2",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Revised direction issued to North and West Northamptonshire Unitary Authorities: February 2022",
+          "link": "https://www.gov.uk/government/publications/revised-direction-issued-to-north-and-west-northamptonshire-unitary-authorities-february-2022",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "Energy leads government’s drive to reindustrialise Britain",
+          "link": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        },
+        {
+          "title": "2  unregistered waste operators pay £7,918 in fines and costs",
+          "link": "https://www.gov.uk/government/news/2-unregistered-waste-operators-pay-7918-in-fines-and-costs",
+          "summary": "GOV.UK 官方通告",
+          "reject_reason": "未命中任何跨境业务关键词",
+          "rule_triggered": "non_seller_news",
+          "source": "GOV.UK",
+          "pub_time": "2026-12-23 04:10:28"
+        }
+      ]
+    },
+    "statuses": {
+      "Amazon Seller News": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "TikTok Shop Seller": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Shopify Changelog": {
+        "candidates_found": 1,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "eBay Seller Updates": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Walmart Release Notes": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Shopee": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Lazada": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "AliExpress": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Temu": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "SHEIN": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Mercado Libre": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Coupang": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Rakuten": {
+        "candidates_found": 1,
+        "confirmed_count": 1,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "Qoo10": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Allegro": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Kaufland Global": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Alibaba.com": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Global Sources": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Made-in-China": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "BigCommerce": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "WooCommerce": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "SHOPLINE": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "Federal Register": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "GOV.UK": {
+        "candidates_found": 8,
+        "confirmed_count": 0,
+        "quarantined_count": 8,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_all_quarantined"
+      },
+      "CBP": {
+        "candidates_found": 7,
+        "confirmed_count": 7,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "USTR": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "EU Taxation": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "海关总署": {
+        "candidates_found": 8,
+        "confirmed_count": 7,
+        "quarantined_count": 0,
+        "dropped_count": 1,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "商务部": {
+        "candidates_found": 8,
+        "confirmed_count": 6,
+        "quarantined_count": 0,
+        "dropped_count": 2,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "税务总局": {
+        "candidates_found": 8,
+        "confirmed_count": 7,
+        "quarantined_count": 0,
+        "dropped_count": 1,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "USPS Service Alerts": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "DHL": {
+        "candidates_found": 8,
+        "confirmed_count": 6,
+        "quarantined_count": 0,
+        "dropped_count": 2,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_with_confirmed"
+      },
+      "FedEx": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      },
+      "UPS": {
+        "candidates_found": 0,
+        "confirmed_count": 0,
+        "quarantined_count": 0,
+        "dropped_count": 0,
+        "error_message": null,
+        "last_run_at": "2026-12-23T04:10:28.840212",
+        "status": "ok_no_candidates"
+      }
+    },
+    "summary": {
+      "total_confirmed": 35,
+      "total_quarantined": 8,
+      "total_dropped": 6
+    }
+  },
+  {
     "date": "2026-12-22",
     "news": {
       "Amazon Seller News": [
